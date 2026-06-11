@@ -1,0 +1,365 @@
+{
+  "version": 1,
+  "skills": {
+    "ace-step": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "ace-step/SKILL.md",
+      "computedHash": "05d1114168588c00710416b393fb054c22e019ad3b8a2afc1ca5dbc9bf1ee164"
+    },
+    "ai-avatar-video": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "ai-avatar-video/SKILL.md",
+      "computedHash": "d16c4d30049bbd87b94c4e66a10cbd89f0d1dbb62544fb771c68deeb41ddce7e"
+    },
+    "ai-image-generation": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "ai-image-generation/SKILL.md",
+      "computedHash": "06f41b40b32a080bc38536156b80a7d4a3175e1b1eeece55fc125e54bee467f3"
+    },
+    "ai-music": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "ai-music/SKILL.md",
+      "computedHash": "8f9d13767c92d5880914a92ea0c7c723f43003e4ed86f1590737535b3493868d"
+    },
+    "ai-video-generation": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "ai-video-generation/SKILL.md",
+      "computedHash": "a23d1ed6537a9a0543bb39fc9b3c3eaccff2c67062e906a6fd324129520faf94"
+    },
+    "cloudflare-vpc-services": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/cloudflare-vpc-services/SKILL.md",
+      "computedHash": "f99f0d38d7111b878b78f985b7b9a383fa71f43e7a85cf6cbc2255fcd7b3be76"
+    },
+    "code-reviewer": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/code-reviewer/SKILL.md",
+      "computedHash": "d22619514cf9eeb49a1dd625ff31abf3d2194f029b001dd74792e16786c3b4b9"
+    },
+    "codex-pet": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "codex-pet/SKILL.md",
+      "computedHash": "90ef9c9b57ee98844291b3dea746fe40d3dc985c711ae8a149f5a84d6bf908a1"
+    },
+    "commit-helper": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/commit-helper/SKILL.md",
+      "computedHash": "a4b1df0a3eb71d9c9cbb8d715dee24d9416953aee35441f7a304fd1fdfa9abe8"
+    },
+    "controlnet-pose": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "controlnet-pose/SKILL.md",
+      "computedHash": "5ea3816317d1661d1bbd6d5d6f9db80b29b473f9ebb2ee13bab1d67b188aad23"
+    },
+    "elevenlabs-music-generation": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "elevenlabs-music-generation/SKILL.md",
+      "computedHash": "d86973f0066ea652a66e7d81fa78b30ef11a0f1cddd7855fd713244ba16d9df4"
+    },
+    "esphome-box3-builder": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/esphome-box3-builder/SKILL.md",
+      "computedHash": "17d4d774cb7692caa7216ca012ebbbd22bc411b627f96e9a4ae68f30a5e637f6"
+    },
+    "esphome-config-helper": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/esphome-config-helper/SKILL.md",
+      "computedHash": "16b23777556893dc4cae4ff6bd70147fcb65ff640b2b6346433d9e28490e82aa"
+    },
+    "face-swap": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "face-swap/SKILL.md",
+      "computedHash": "e4d61aad08ccadf23cf5429535490bcb7041774c6252bfc483fc884b5d7b0b7d"
+    },
+    "flux-2-klein": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "flux-2-klein/SKILL.md",
+      "computedHash": "6b02c995ed50c34d7df0184b53d79d7c68b06d915dddb8aab119d511a0ef2b98"
+    },
+    "flux-kontext": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "flux-kontext/SKILL.md",
+      "computedHash": "b12a895c4fc746c4cb82249a5aa97f527b78ea9bd04eee8dc264b4a67e7122fe"
+    },
+    "frigate-configurator": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/frigate-configurator/SKILL.md",
+      "computedHash": "cb8f016cb5f30ac6081e347847cccf3abca701b59ca2ba1233554c397d42f2a6"
+    },
+    "gpt-image-2": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "gpt-image-2/SKILL.md",
+      "computedHash": "e1647bdf96f4c5e26e485366967a2ed4389c73930a2fe7737abc7f52eab8d22a"
+    },
+    "gpt-image-edit": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "gpt-image-edit/SKILL.md",
+      "computedHash": "009adeb99a5f985e382d0eed3c3c90fc72b168201c6eceba25d8cb2605bc639e"
+    },
+    "grafana-billing": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/grafana-billing/SKILL.md",
+      "computedHash": "796a33c5fdaaba5a69a91e90f5fb4f2f7a237a98bcf44ed35ae17aa23a1c102b"
+    },
+    "grafana-plugin-scaffolding": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/grafana-plugin-scaffolding/SKILL.md",
+      "computedHash": "27a0d1199f0b7779d16f5f9267951d0afecc6092ee6815374327cdd31bda01ec"
+    },
+    "ha-addon": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/ha-addon/SKILL.md",
+      "computedHash": "87718349951f654241255bcfab6e6777db83caadd74ed232471dd9507c4f6cf6"
+    },
+    "ha-api": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/ha-api/SKILL.md",
+      "computedHash": "bac9dc19f17ab9f1fe79d0f2a6c86e9c57dba75f22d73168dcd1582770706c15"
+    },
+    "ha-automation": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/ha-automation/SKILL.md",
+      "computedHash": "2d22e605dbd2170570371d98c668a1c50d1700384024d36993551e6c9d4037d3"
+    },
+    "ha-dashboard": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/ha-dashboard/SKILL.md",
+      "computedHash": "f9a56dc383b5186e6a7734d6f74002502987a2bec28a647b510eb741519077e2"
+    },
+    "ha-energy": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/ha-energy/SKILL.md",
+      "computedHash": "ab1becde0919f6d5bebdfcbd24b9913748f3889a2dd42f3880af9530ae8f99f5"
+    },
+    "ha-integration": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/ha-integration/SKILL.md",
+      "computedHash": "dc87365208adc2627ba67e3c891b7e277f68c3eb75ea8ec3a025acf808aecc7d"
+    },
+    "ha-voice": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/ha-voice/SKILL.md",
+      "computedHash": "42265de802a1a6e9467e654ea2ceede019287e0c7fee628fe765a2d7bc9054b9"
+    },
+    "happyhorse-1-0": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "happyhorse-1-0/SKILL.md",
+      "computedHash": "7de2841fb65a970d26ddf8ef53e1ecb79b59c79bb8db407dc2a7c438d4110db7"
+    },
+    "image-edit": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "image-edit/SKILL.md",
+      "computedHash": "9200d5fda0755433f7b0f4b706c08ad3017108f641bdd13d08d101b6f87c3843"
+    },
+    "image-inpainting": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "image-inpainting/SKILL.md",
+      "computedHash": "e5c5bde3a7eccc45636cd9963d68b0989071ba7b7cabc229f1caf208a151b363"
+    },
+    "image-outpainting": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "image-outpainting/SKILL.md",
+      "computedHash": "1bc3e26711c935463c9b0d64c69209cc200c89bd9cb31f4c9f78396122cd5805"
+    },
+    "image-to-video": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "image-to-video/SKILL.md",
+      "computedHash": "ff4a666a6db5af1c3aefe40c6379dd445177cfaa2bd51a1834c4ccf476ffd882"
+    },
+    "kling-3-0": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "kling-3-0/SKILL.md",
+      "computedHash": "7945e3ee487f995d78765dfdd2e0a6b579fb86e8fbe7c1029a00d85bf208da19"
+    },
+    "kubernetes-health": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/kubernetes-health/SKILL.md",
+      "computedHash": "7434fd7c6149a5146b10b1dcec9c292aa8eff5f8bc5c44160e6d68c9cfe2ec7b"
+    },
+    "kubernetes-operations": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/kubernetes-operations/SKILL.md",
+      "computedHash": "3e136a52b7d4f43299d1a89d10113a676595061635fbb9911bfae768e6e246a3"
+    },
+    "linear": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/linear/SKILL.md",
+      "computedHash": "7d67c06e92c981390ce08136b407bff47badabddfec573471245420bd35af89f"
+    },
+    "lipsync": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "lipsync/SKILL.md",
+      "computedHash": "a2dcb39b46736c170437ed18d57ff5e487c890401629a5237d91ede0cfd5b5f8"
+    },
+    "nano-banana-2": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "nano-banana-2/SKILL.md",
+      "computedHash": "bd54876d7d58a56eb64c3279dedc9894d0266ffa4cbf1c110fbfc91597abbb3c"
+    },
+    "nano-banana-edit": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "nano-banana-edit/SKILL.md",
+      "computedHash": "afa784079e20973f131ccc306e33b1e443c9e32ccdc8ce77b7429285b964f48b"
+    },
+    "prisma-cli": {
+      "source": "prisma/skills",
+      "sourceType": "github",
+      "skillPath": "prisma-cli/SKILL.md",
+      "computedHash": "f41a5af7f25a686631a0e2a8b7031f3c57e0e06b81932f6389736d930d05fa54"
+    },
+    "prisma-client-api": {
+      "source": "prisma/skills",
+      "sourceType": "github",
+      "skillPath": "prisma-client-api/SKILL.md",
+      "computedHash": "7825288518e0722b497de03367a1aee477fc61b0b488d456b9b6257294c005ae"
+    },
+    "prisma-compute": {
+      "source": "prisma/skills",
+      "sourceType": "github",
+      "skillPath": "prisma-compute/SKILL.md",
+      "computedHash": "7c91b9982b7860100515597e20a760c3f4faa2ec1392e912a28230a01e56b30b"
+    },
+    "prisma-database-setup": {
+      "source": "prisma/skills",
+      "sourceType": "github",
+      "skillPath": "prisma-database-setup/SKILL.md",
+      "computedHash": "0d6f44ac34b1ed3f8ed2970ecf90483d0f658fd1d204458f62bfefa28f31b095"
+    },
+    "prisma-driver-adapter-implementation": {
+      "source": "prisma/skills",
+      "sourceType": "github",
+      "skillPath": "prisma-driver-adapter-implementation/SKILL.md",
+      "computedHash": "86034220752575ac0551aa3d579ed0bdfb90616000ae5703bf11e47b655ec7d1"
+    },
+    "prisma-postgres": {
+      "source": "prisma/skills",
+      "sourceType": "github",
+      "skillPath": "prisma-postgres/SKILL.md",
+      "computedHash": "fd8f16f26e2cce1dd3e8e7916dcddbffddf295003eba86141f53e9d2d9d2bc0c"
+    },
+    "prisma-postgres-setup": {
+      "source": "prisma/skills",
+      "sourceType": "github",
+      "skillPath": "prisma-postgres-setup/SKILL.md",
+      "computedHash": "c89d3aa91285d8e4964fcaa5238c99a3d3c20b617e032e731cf632330a85a5a6"
+    },
+    "prisma-upgrade-v7": {
+      "source": "prisma/skills",
+      "sourceType": "github",
+      "skillPath": "prisma-upgrade-v7/SKILL.md",
+      "computedHash": "075d1fc3156d5593c3e9a559ebb07f82a2991db07125ff9df16ad90270f5c584"
+    },
+    "relight": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "relight/SKILL.md",
+      "computedHash": "654f9deb3e3b2d124c6548bf6d6029ac26bc295fb126e77dbb255152cb2478ad"
+    },
+    "runcomfy-cli": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "runcomfy-cli/SKILL.md",
+      "computedHash": "07d5087dffd6fe2a651908e305eb858d5274066ae00cf48440aa4b1a891efc0c"
+    },
+    "seedance-v2": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "seedance-v2/SKILL.md",
+      "computedHash": "a73a04a285a6589b5544600c4dcc1b864cf53cbff39f555a91b61e5e2531fe88"
+    },
+    "tauri-v2": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/tauri-v2/SKILL.md",
+      "computedHash": "7108944eec3bef17686df9ebae9c9bdbee7809744930c8734c979e3c4573eaab"
+    },
+    "typescript-v6": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/typescript-v6/SKILL.md",
+      "computedHash": "f49dff80f8be518aa27a2292a013d0f27dca0072ba3f1c3f64e9abd2547dee60"
+    },
+    "video-edit": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "video-edit/SKILL.md",
+      "computedHash": "f5e3dae395e536ff13fb2f66c20bbe84120739c161ff4a95b9c9e168b4d84105"
+    },
+    "video-extend": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "video-extend/SKILL.md",
+      "computedHash": "3cc1f2883788607f6647e27182694f6446c017ef269658597af5066f2c613242"
+    },
+    "video-inpainting": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "video-inpainting/SKILL.md",
+      "computedHash": "76535b7590547b844bea8aefa99558d5568bf87bc185e007b83e2858415b17da"
+    },
+    "video-outpainting": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "video-outpainting/SKILL.md",
+      "computedHash": "e48b2084b456716d6ed9f7d06c6b4a87c5e6f6840c7cfd44314f1d509e42b464"
+    },
+    "vite-v8": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/vite-v8/SKILL.md",
+      "computedHash": "a67d6d3ee3edfe17393ea06cec103b20866b9e779b1adf4cd25eb2f7ccde5ef5"
+    },
+    "vitest-v4": {
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/vitest-v4/SKILL.md",
+      "computedHash": "02b81f478420a5a667df721cdb1e02bcb6709e45ee83ce616de1a7a8039b347c"
+    },
+    "wan-2-7": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "wan-2-7/SKILL.md",
+      "computedHash": "2059986eadd0f8baf502d833c416c084a8fea4cd3b9b3f6c7249db2c9dd0b9f9"
+    }
+  }
+}

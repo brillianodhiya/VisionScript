@@ -1,0 +1,114 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+// 1. Workspace (Mendukung multi-workspace pengembang)
+model Workspace {
+  id         String     @id @default(uuid())
+  name       String
+  projects   Project[]
+  apiKeys    ApiKey[]
+  createdAt  DateTime   @default(now()) @map("created_at")
+  updatedAt  DateTime   @updatedAt @map("updated_at")
+
+  @@map("workspaces")
+}
+
+// 2. ApiKey (Penyimpanan kunci API terenkripsi untuk BYOK)
+model ApiKey {
+  id             String    @id @default(uuid())
+  workspaceId    String    @map("workspace_id")
+  workspace      Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  providerName   String    @map("provider_name") // e.g., 'openai-compatible', 'elevenlabs', 'deepgram'
+  encryptedKey   String    @map("encrypted_key") // Kunci API yang terenkripsi AES-256-GCM
+  baseUrl        String?   @map("base_url")     // Base URL endpoint kustom (misal untuk 9Router)
+  selectedModel  String?   @map("selected_model") // Model terpilih (opsional)
+  iv             String    // Initialization Vector untuk dekripsi
+  authTag        String    @map("auth_tag")     // GCM Auth Tag untuk verifikasi integritas
+  createdAt      DateTime  @default(now()) @map("created_at")
+  updatedAt      DateTime  @updatedAt @map("updated_at")
+
+  @@unique([workspaceId, providerName])
+  @@map("api_keys")
+}
+
+// 3. Project (Setiap video eksperimen adalah satu project)
+model Project {
+  id             String             @id @default(uuid())
+  workspaceId    String             @map("workspace_id")
+  workspace      Workspace          @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  title          String
+  description    String?
+  targetDuration Int                @map("target_duration") // dalam detik
+  aspectRatio    String             @default("16:9") @map("aspect_ratio")
+  visualStyle    String             @default("minimalist") @map("visual_style")
+  language       String             @default("id")
+  status         String             @default("ideation") // ideation, storyboarding, rendering, completed
+  panels         StoryboardPanel[]
+  chats          TimelineChat[]
+  learningLogs   UserLearningLog[]
+  createdAt      DateTime           @default(now()) @map("created_at")
+  updatedAt      DateTime           @updatedAt @map("updated_at")
+
+  @@map("projects")
+}
+
+// 4. StoryboardPanel (Scene Card dalam papan grid)
+model StoryboardPanel {
+  id                    String    @id @default(uuid())
+  projectId             String    @map("project_id")
+  project               Project   @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  sequenceNumber        Int       @map("sequence_number")
+  estimatedStartTime    Int       @map("estimated_start_time") // Detik relatif
+  estimatedEndTime      Int       @map("estimated_end_time")   // Detik relatif
+  actualStartTime       Int?      @map("actual_start_time")
+  actualEndTime         Int?      @map("actual_end_time")
+  promptInstruction     String    @map("prompt_instruction")
+  narrationScript       String?   @map("narration_script")     // Teks pembawaan / naskah suara pengisi video
+  
+  // Fitur Code Snippet Visualizer
+  codeSnippet           String?   @map("code_snippet")        // Kode mentah yang diinsert user
+  codeLanguage          String?   @map("code_language")       // Bahasa kodingan (e.g. javascript, rust)
+  
+  sketchPlaceholderUrl  String?   @map("sketch_placeholder_url")
+  userUploadedVideoUrl  String?   @map("user_uploaded_video_url")
+  aiGeneratedVideoUrl   String?   @map("ai_generated_video_url")
+  activeAssetType       String    @default("sketch") @map("active_asset_type") // sketch, user_video, ai_video, code_preview
+  status                String    @default("gray") // gray, processing, ready
+  createdAt             DateTime  @default(now()) @map("created_at")
+  updatedAt             DateTime  @updatedAt @map("updated_at")
+
+  @@unique([projectId, sequenceNumber])
+  @@map("storyboard_panels")
+}
+
+// 5. TimelineChat (Riwayat revisi berbasis timestamp)
+model TimelineChat {
+  id               String   @id @default(uuid())
+  projectId        String   @map("project_id")
+  project          Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  sender           String   // 'user' atau 'ai'
+  message          String
+  pinnedStartTime  Int?     @map("pinned_start_time") // Detik relatif
+  pinnedEndTime    Int?     @map("pinned_end_time")   // Detik relatif
+  isExecuted       Boolean  @default(false) @map("is_executed")
+  createdAt        DateTime @default(now()) @map("created_at")
+
+  @@map("timeline_chats")
+}
+
+// 6. UserLearningLog (Data pembelajaran dari klip video yang di-submit)
+model UserLearningLog {
+  id             String   @id @default(uuid())
+  projectId      String   @map("project_id")
+  project        Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  metricsJSON    String   @map("metrics_json") // JSON untuk menyimpan analisis audio (WPM), teks, & visual
+  createdAt      DateTime @default(now()) @map("created_at")
+
+  @@map("user_learning_logs")
+}
